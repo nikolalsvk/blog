@@ -10,7 +10,7 @@
   "dependencies": {
     "@fontsource/josefin-sans": "^5.3.0",
     "@fontsource/roboto": "^5.3.0",
-    "@sentry/gatsby": "^11.9.0",
+    "@sentry/gatsby": "^11.23.0",
     "firebase": "^13.1.0",
     "gatsby": "^5.16.1",
     "gatsby-plugin-feed": "^5.16.0",
